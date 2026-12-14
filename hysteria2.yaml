@@ -1,30 +1,40 @@
 proxies:
-  - name: "hy2 22"
+  - name: "hy2 26"
     type: hysteria2
-    server: "178.17.58.55"
+    server: "188.225.38.181"
     port: 443
-    password: "M2NbFywBXjS9Ova8SgqRrQkp"
+    password: "0xJ5rAQVkpnQxcwec26DWh"
     udp: true
-    sni: "de-tg.fastlanehosting.ru"
-  - name: "hy2 25"
+    sni: "www.godotengine.org"
+    skip-cert-verify: true
+  - name: "hy2 28"
     type: hysteria2
-    server: "musicclips.videolinks.ru"
-    port: 8443
-    password: "rstnnl2705"
+    server: "hys3.freelines.net"
+    port: 443
+    password: "4a52c165e81fa8fc"
     udp: true
-    sni: "musicclips.videolinks.ru"
+    sni: "www.apple.com"
     skip-cert-verify: true
     obfs: "salamander"
-    obfs-password: "hH0l2Acqz3RtodoSCNCpNJqDSZtp4Qw"
-  - name: "hy2 43"
+    obfs-password: "a16d0be0"
+  - name: "hy2 55"
     type: hysteria2
-    server: "130.162.250.164"
+    server: "hk-hkg-dc23-004.node.valaccess.com"
     port: 443
-    password: "e169856c-7c19-4908-9bdf-448dc846163a"
+    password: "29794dae-06ca-4b62-94f2-220b5858d39b"
     udp: true
-    sni: "www.bing.com"
+    sni: "na.node.valaccess.com"
+    obfs: "salamander"
+    obfs-password: "TB3NFWHCbuXajqux"
+  - name: "hy2 66"
+    type: hysteria2
+    server: "starlink-fsg7.6send.com"
+    port: 443
+    password: "IhxAvkqJjKQvKDeV3VRlGOwd"
+    udp: true
+    sni: "www.cloudflare.com"
     skip-cert-verify: true
-  - name: "hy2 125"
+  - name: "hy2 82"
     type: hysteria2
     server: "93.119.195.207"
     port: 443
@@ -32,3 +42,20 @@ proxies:
     udp: true
     sni: "nl.minon.pro"
     skip-cert-verify: true
+  - name: "hy2 121"
+    type: hysteria2
+    server: "5.129.235.85"
+    port: 443
+    password: "gf1:gfhysteria2024"
+    udp: true
+    skip-cert-verify: true
+  - name: "hy2 143"
+    type: hysteria2
+    server: "48.102.142.245"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    udp: true
+    sni: "fi-reserv.alderfield.apruxdomain.xyz"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
