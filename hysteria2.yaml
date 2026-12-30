@@ -1,33 +1,38 @@
 proxies:
-  - name: "hy2 64"
+  - name: "hy2 66"
     type: hysteria2
-    server: "66.94.121.46"
+    server: "hys23.freelines.net"
     port: 443
-    password: "gf1"
+    password: "y0qochAspE+u-HLfrip-"
     udp: true
-    sni: "66.94.121.46"
+    sni: "Google.com"
     skip-cert-verify: true
-  - name: "hy2 74"
+    obfs: "salamander"
+    obfs-password: "2pU!&Brls!0exuP+!4so"
+  - name: "hy2 105"
+    type: hysteria2
+    server: "hys231.freelines.net"
+    port: 443
+    password: "y0qochAspE+u-HLfrip-"
+    udp: true
+    sni: "Google.com"
+    skip-cert-verify: true
+    obfs: "salamander"
+    obfs-password: "2pU!&Brls!0exuP+!4so"
+  - name: "hy2 116"
+    type: hysteria2
+    server: "131.123.42.245"
+    port: 443
+    password: "93cd9d9c-5cb8-4377-8604-0c366d424282"
+    udp: true
+    sni: "bg.santexsaratov.com"
+    alpn:
+      - "h3"
+  - name: "hy2 138"
     type: hysteria2
     server: "faq.wwwinternetvideo.click"
     port: 443
     password: "sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX"
     udp: true
     sni: "cabinet.wwwinternetvideo.click"
-    skip-cert-verify: true
-  - name: "hy2 98"
-    type: hysteria2
-    server: "de.1.22.washing.help"
-    port: 443
-    password: "umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx"
-    udp: true
-    sni: "germany1.h2corp.local"
-    skip-cert-verify: true
-  - name: "hy2 112"
-    type: hysteria2
-    server: "82.38.60.15"
-    port: 8443
-    password: "VB92_Ka9qwef143K_L23K1hz3_bF_Hz62uT_Bn1_sC"
-    udp: true
-    sni: "hopp-us.yyuyy.com"
     skip-cert-verify: true
