@@ -1,12 +1,5 @@
 proxies:
-  - name: "hy2 10"
-    type: hysteria2
-    server: "104.168.102.17"
-    port: 443
-    password: "sysadmin.sysadmin"
-    udp: true
-    skip-cert-verify: true
-  - name: "hy2 26"
+  - name: "hy2 13"
     type: hysteria2
     server: "66.94.121.46"
     port: 443
@@ -14,18 +7,20 @@ proxies:
     udp: true
     sni: "vk.com"
     skip-cert-verify: true
-  - name: "hy2 51"
+  - name: "hy2 39"
     type: hysteria2
-    server: "37.123.193.73"
+    server: "31.59.83.175"
     port: 443
-    password: "sysadmin.sysadmin"
+    password: "75d74301-ecd7-4869-8325-137e35119a83"
     udp: true
-    skip-cert-verify: true
-  - name: "hy2 67"
+    sni: "mk-hy2.static-s3.org"
+    alpn:
+      - "h3"
+  - name: "hy2 93"
     type: hysteria2
-    server: "5.129.235.85"
+    server: "194.238.40.185"
     port: 443
-    password: "gf1:gfhysteria2024"
+    password: "eb0e3aec-f67f-4fa2-8577-b0bff0484e77"
     udp: true
-    sni: "www.bing.com"
+    sni: "kaz0001hy01.packet-drop-society.net"
     skip-cert-verify: true
